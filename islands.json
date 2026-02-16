@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "last_updated": "2026-02-16",
+    "total_islands": 185,
+    "source": "https://yein.cn"
+  },
+  "islands": [
+    {
+      "id": 1,
+      "name": "Soneva Fushi",
+      "atoll": "Baa",
+      "resort_type": "luxury",
+      "price_range": { "min": 1500, "max": 5000, "currency": "USD" },
+      "rating": 4.9,
+      "features": ["private_pool", "beach_villa", "spa", "diving", "kids_club"],
+      "best_for": ["honeymoon", "luxury", "families"],
+      "transfer": { "type": "seaplane", "duration_minutes": 35 },
+      "room_count": 65,
+      "website": "https://yein.cn/islands/soneva-fushi"
+    },
+    {
+      "id": 2,
+      "name": "Baros Maldives",
+      "atoll": "North Male",
+      "resort_type": "luxury",
+      "price_range": { "min": 800, "max": 2500, "currency": "USD" },
+      "rating": 4.8,
+      "features": ["private_pool", "overwater_villa", "spa", "diving", "snorkeling"],
+      "best_for": ["honeymoon", "couples", "diving"],
+      "transfer": { "type": "speedboat", "duration_minutes": 25 },
+      "room_count": 75,
+      "website": "https://yein.cn/islands/baros"
+    },
+    {
+      "id": 3,
+      "name": "Kandima Maldives",
+      "atoll": "Dhaalu",
+      "resort_type": "mid_range",
+      "price_range": { "min": 400, "max": 1200, "currency": "USD" },
+      "rating": 4.6,
+      "features": ["private_pool", "beach_villa", "spa", "diving", "kids_club", "water_sports"],
+      "best_for": ["families", "groups", "active"],
+      "transfer": { "type": "seaplane", "duration_minutes": 40 },
+      "room_count": 268,
+      "website": "https://yein.cn/islands/kandima"
+    },
+    {
+      "id": 4,
+      "name": "Lily Beach Resort",
+      "atoll": "South Ari",
+      "resort_type": "mid_range",
+      "price_range": { "min": 500, "max": 1500, "currency": "USD" },
+      "rating": 4.5,
+      "features": ["all_inclusive", "overwater_villa", "spa", "diving", "kids_club"],
+      "best_for": ["families", "value", "all_inclusive"],
+      "transfer": { "type": "seaplane", "duration_minutes": 25 },
+      "room_count": 119,
+      "website": "https://yein.cn/islands/lily-beach"
+    },
+    {
+      "id": 5,
+      "name": "Vilamendhoo Island Resort",
+      "atoll": "South Ari",
+      "resort_type": "mid_range",
+      "price_range": { "min": 350, "max": 900, "currency": "USD" },
+      "rating": 4.4,
+      "features": ["beach_villa", "overwater_villa", "diving", "snorkeling", "all_inclusive"],
+      "best_for": ["diving", "snorkeling", "couples"],
+      "transfer": { "type": "seaplane", "duration_minutes": 35 },
+      "room_count": 184,
+      "website": "https://yein.cn/islands/vilamendhoo"
+    }
+  ]
+}

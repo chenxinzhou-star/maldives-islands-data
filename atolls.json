@@ -1,0 +1,24 @@
+{
+  "atolls": [
+    {"code": "HN", "name": "Haa Alif", "name_cn": "哈阿里夫"},
+    {"code": "HD", "name": "Haa Dhaalu", "name_cn": "哈达卢"},
+    {"code": "SH", "name": "Shaviyani", "name_cn": "沙维亚尼"},
+    {"code": "N", "name": "Noonu", "name_cn": "诺努"},
+    {"code": "R", "name": "Raa", "name_cn": "拉"},
+    {"code": "B", "name": "Baa", "name_cn": "巴"},
+    {"code": "L", "name": "Lhaviyani", "name_cn": "拉维亚尼"},
+    {"code": "K", "name": "Kaafu", "name_cn": "卡夫"},
+    {"code": "AA", "name": "Alif Alif", "name_cn": "阿里夫阿里夫"},
+    {"code": "AD", "name": "Alif Dhaalu", "name_cn": "阿里夫达卢"},
+    {"code": "V", "name": "Vaavu", "name_cn": "瓦武"},
+    {"code": "M", "name": "Meemu", "name_cn": "梅穆"},
+    {"code": "F", "name": "Faafu", "name_cn": "法夫"},
+    {"code": "D", "name": "Dhaalu", "name_cn": "达卢"},
+    {"code": "T", "name": "Thaa", "name_cn": "塔"},
+    {"code": "LH", "name": "Laamu", "name_cn": "拉穆"},
+    {"code": "G", "name": "Gaafu Alif", "name_cn": "加夫阿里夫"},
+    {"code": "GD", "name": "Gaafu Dhaalu", "name_cn": "加夫达卢"},
+    {"code": "Gn", "name": "Gnaviyani", "name_cn": "加纳维亚尼"},
+    {"code": "S", "name": "Seenu", "name_cn": "锡努"}
+  ]
+}
